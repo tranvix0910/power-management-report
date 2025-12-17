@@ -1,0 +1,31 @@
+# PlatformIO
+.pio/
+.vscode/
+.clang_complete
+.gcc-flags.json
+
+# Secrets and Certificates (IMPORTANT!)
+lib/secrets/secrets_esp32.h
+lib/secrets/Cert/*
+*.pem
+*.key
+*.crt
+
+# Build files
+*.o
+*.elf
+*.bin
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+*.code-workspace
+.idea/
+
+# Logs
+*.log
